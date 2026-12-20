@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://i.pinimg.com/1200x/79/98/c3/7998c32e698ddde1f5ddd54efe4e56c3.jpg" alt="Banner de perfil de Alan Quintana" width="100%" height="220" style="object-fit: cover; border-radius: 12px;" />
+<img src="https://i.pinimg.com/1200x/79/98/c3/7998c32e698ddde1f5ddd54efe4e56c3.jpg" alt="Banner de perfil de Alan Quintana" width="100%" height="260" style="object-fit: cover; border-radius: 12px;" />
 
 # Hola, soy Alan Quintana 👋
 
